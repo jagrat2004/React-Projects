@@ -1,0 +1,167 @@
+########################################
+# Node / React / JavaScript Projects
+########################################
+
+# Dependencies
+node_modules/
+bower_components/
+
+# Build output
+dist/
+build/
+public/build/
+.next/
+out/
+.cache/
+.temp/
+tmp/
+temp/
+
+# Production files
+*.min.js
+*.min.css
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+*.log
+
+########################################
+# Environment Files (Very Important)
+########################################
+
+.env
+.env.*
+!.env.example
+
+########################################
+# OS Files
+########################################
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+########################################
+# IDE / Editor Files
+########################################
+
+# VS Code
+.vscode/
+.history/
+
+# JetBrains (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+
+# Others
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+########################################
+# Temporary Files
+########################################
+
+*.tmp
+*.temp
+*.swp
+*.swo
+*.bak
+*.tmp
+*.orig
+
+########################################
+# Git backup / merge files
+########################################
+
+*.merge
+*.diff
+*.patch
+
+########################################
+# Images / Media (Optional)
+########################################
+
+*.psd
+*.ai
+*.sketch
+
+########################################
+# TypeScript
+########################################
+
+*.tsbuildinfo
+
+########################################
+# Python (if mixed project)
+########################################
+
+__pycache__/
+*.pyc
+
+########################################
+# Other Project Types
+########################################
+
+# Svelte
+.svelte-kit/
+
+# Next.js
+.vercel/
+.next/
+
+# Remix
+.build/
+
+# Expo / React Native
+.expo/
+.expo-shared/
+android/
+ios/
+
+# Firebase
+.firebase/
+firestore-debug.log
+
+# Docker
+docker-data/
+*.pid
+
+########################################
+# Security
+########################################
+
+# Private keys
+*.pem
+*.key
+*.crt
+*.p12
+
+########################################
+# Archives
+########################################
+
+*.zip
+*.tar
+*.tar.gz
+*.rar
+
+########################################
+# Local custom
+########################################
+
+# Personal local files
+local/
+secret/
+notes/
